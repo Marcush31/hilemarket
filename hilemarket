@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HileMarket.PRO - En İyi Oyun Hileleri</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: #fff;
+      min-height: 100vh;
+    }
+    header {
+      background: rgba(0,0,0,0.8);
+      padding: 15px 0;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 28px;
+      color: #00ff88;
+      text-shadow: 0 0 10px #00ff88;
+    }
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    .nav-links a:hover { color: #00ff88; }
+
+    main { padding-top: 100px; }
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 48px;
+      margin-bottom: 20px;
+      background: linear-gradient(45deg, #00ff88, #00d4ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p { font-size: 18px; color: #ccc; max-width: 700px; margin: 0 auto 40px; }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      padding: 40px 20px;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border-radius: 15px;
+      overflow: hidden;
+      transition: 0.3s;
+      border: 1px solid rgba(0,255,136,0.2);
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 30px rgba(0,255,136,0.3);
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card-body {
+      padding: 20px;
+    }
+    .card-title {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #00ff88;
+    }
+    .stars {
+      color: #ffd700;
+      margin-bottom: 10px;
+    }
+    .price {
+      font-size: 24px;
+      font-weight: bold;
+      color: #00d4ff;
+      margin-bottom: 15px;
+    }
+    .stock {
+      background: #00ff88;
+      color: #000;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      display: inline-block;
+      margin-bottom: 15px;
+    }
+    .btn {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(45deg, #00ff88, #00d4ff);
+      border: none;
+      border-radius: 8px;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(0,0,0,0.5);
+      margin-top: 50px;
+    }
+    footer p { color: #888; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="nav">
+        <div class="logo">HILEMARKET.PRO</div>
+        <div class="nav-links">
+          <a href="#">Ana Sayfa</a>
+          <a href="#">Hileler</a>
+          <a href="#">Destek</a>
+          <a href="#">Giriş Yap</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>EN İYİ OYUN HİLELERİ</h1>
+        <p>Valorant, CS2, Fortnite ve daha fazlası için %100 tespit edilemeyen hileler. 7/24 destek, anında teslimat!</p>
+      </div>
+    </section>
+
+    <section class="products">
+      <div class="container">
+        <div class="card">
+          <img src="https://via.placeholder.com/300x180/00ff88/000000?text=VALORANT+AIMBOT" alt="Valorant">
+          <div class="card-body">
+            <h3 class="card-title">VALORANT ULTRA AIM</h3>
+            <div class="stars">★★★★★</div>
+            <div class="price">299 ₺</div>
+            <div class="stock">STOĞA SON 3</div>
+            <button class="btn">HEMEN SATIN AL</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://via.placeholder.com/300x180/00d4ff/000000?text=CS2+WALLHACK" alt="CS2">
+          <div class="card-body">
+            <h3 class="card-title">CS2 GHOST MODE</h3>
+            <div class="stars">★★★★★</div>
+            <div class="price">249 ₺</div>
+            <div class="stock">YENİ GELDİ</div>
+            <button class="btn">HEMEN SATIN AL</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://via.placeholder.com/300x180/ff00ff/000000?text=FORTNITE+FLY" alt="Fortnite">
+          <div class="card-body">
+            <h3 class="card-title">FORTNITE FLY HACK</h3>
+            <div class="stars">★★★★☆</div>
+            <div class="price">199 ₺</div>
+            <div class="stock">POPÜLER</div>
+            <button class="btn">HEMEN SATIN AL</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 HileMarket.PRO - Tüm hakları saklıdır. Bu bir demo sitesidir.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
